@@ -23,7 +23,10 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c1e75bf (vj1)
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -54,4 +57,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+<<<<<<< HEAD
 >>>>>>> a480699 (Initial commit)
+=======
+>>>>>>> 3b196cb (vj1)
+>>>>>>> c1e75bf (vj1)

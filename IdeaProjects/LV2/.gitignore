@@ -1,4 +1,18 @@
+# Windows system folders
+AppData/
+Cookies/
+Local Settings/
+My Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
 
+# Thumbs.db i Desktop.ini
+Thumbs.db
+Desktop.ini
 
 # IntelliJ IDEA (tvoje već postojeće)
 out/

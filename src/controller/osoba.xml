@@ -1,0 +1,74 @@
+<osobe>
+    <osoba>
+        <id>3</id>
+        <ime>Bob</ime>
+        <prezime>Smith</prezime>
+        <adresa>Main Street 12</adresa>
+        <datumRodjenja>1998-03-10</datumRodjenja>
+        <maticniBroj>1003998123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+    <osoba>
+        <id>4</id>
+        <ime>Eva</ime>
+        <prezime>Jones</prezime>
+        <adresa>Park Avenue 5</adresa>
+        <datumRodjenja>2002-07-22</datumRodjenja>
+        <maticniBroj>2207022123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+    <osoba>
+        <id>5</id>
+        <ime>Mark</ime>
+        <prezime>Taylor</prezime>
+        <adresa>Riverside 8</adresa>
+        <datumRodjenja>1985-11-30</datumRodjenja>
+        <maticniBroj>3011985123456</maticniBroj>
+        <uloga>NASTAVNO_OSOBLJE</uloga>
+    </osoba>
+    <osoba>
+        <id>6</id>
+        <ime>Linda</ime>
+        <prezime>White</prezime>
+        <adresa>Hill Road 3</adresa>
+        <datumRodjenja>1990-02-18</datumRodjenja>
+        <maticniBroj>1802990123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+    <osoba>
+        <id>7</id>
+        <ime>Tom</ime>
+        <prezime>Brown</prezime>
+        <adresa>Maple Street 7</adresa>
+        <datumRodjenja>2001-12-05</datumRodjenja>
+        <maticniBroj>0512012123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+    <osoba>
+        <id>8</id>
+        <ime>Susan</ime>
+        <prezime>Green</prezime>
+        <adresa>Lakeview 10</adresa>
+        <datumRodjenja>1997-09-14</datumRodjenja>
+        <maticniBroj>1409979123456</maticniBroj>
+        <uloga>NASTAVNO_OSOBLJE</uloga>
+    </osoba>
+    <osoba>
+        <id>9</id>
+        <ime>Kevin</ime>
+        <prezime>Black</prezime>
+        <adresa>Oak Street 2</adresa>
+        <datumRodjenja>2003-06-01</datumRodjenja>
+        <maticniBroj>0106032123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+    <osoba>
+        <id>10</id>
+        <ime>Emma</ime>
+        <prezime>Gray</prezime>
+        <adresa>Pine Avenue 9</adresa>
+        <datumRodjenja>1999-04-25</datumRodjenja>
+        <maticniBroj>2504999123456</maticniBroj>
+        <uloga>STUDENT</uloga>
+    </osoba>
+</osobe>

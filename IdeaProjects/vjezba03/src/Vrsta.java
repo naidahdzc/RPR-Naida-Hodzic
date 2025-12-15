@@ -1,0 +1,3 @@
+public enum Vrsta {
+    PILETINA, PURETINA, JANJETINA, TELETINA;
+}

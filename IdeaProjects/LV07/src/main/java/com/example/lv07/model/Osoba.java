@@ -29,8 +29,9 @@ public class Osoba {
         setMaticniBroj(maticniBroj);
     }
 
-    // ---- GETTERI I SETTERI ----
-
+    public String toString() {
+        return id +", "+ ime+ " , " + prezime+" ," + adresa+ " , " + maticniBroj;
+    }
     public int getId() {
         return id.get();
     }
@@ -95,8 +96,6 @@ public class Osoba {
     public void setUloga(Uloga uloga) {
         this.uloga.set(uloga);
     }
-
-    // ---- VALIDACIJA JMBG ----
 
     public boolean ProvjeriMaticniBroj(String maticniBroj) {
         if (datumRodjenja.getValue() == null || maticniBroj == null || maticniBroj.length() < 7)

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.kviz6.controller.StudentController">
+    <Label text="Studenti"
+           maxWidth="Infinity"
+           style="-fx-alignment: center;" />
+    <HBox spacing="10">
+        <Label text="Ime i prezime:"
+               maxWidth="Infinity"
+               HBox.hgrow="ALWAYS"/>
+        <TextField fx:id="imeField"
+                   maxWidth="Infinity"
+                   HBox.hgrow="ALWAYS"/>
+    </HBox>
+    <HBox fx:id="dugmeBox" alignment="CENTER">
+        <Button fx:id="unesiDugme"
+                text="Unesi"/>
+    </HBox>
+    <ListView fx:id="studentiListView"/>
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+</VBox>
